@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+:root {
+    --primary-color: #276ef1;
+    --primary-light: #0059ff;
+    --black:#0d0d0d;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.landing-bg {
+    background-image: url('https://nalchik.myguru.ru/img/cke/Specialist%20remontiruet%20sistemnyj%20blok.jpg');
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
